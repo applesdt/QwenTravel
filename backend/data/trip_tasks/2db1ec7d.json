@@ -1,0 +1,1410 @@
+{
+  "task_id": "2db1ec7d",
+  "plan_id": "2db1ec7d",
+  "status": "completed",
+  "stage": "completed",
+  "progress": 100,
+  "message": "旅行计划生成成功",
+  "result": {
+    "success": true,
+    "message": "旅行计划生成成功",
+    "plan_id": "2db1ec7d",
+    "data": {
+      "city": "黄山",
+      "cities": [
+        "黄山"
+      ],
+      "start_date": "2026-08-06",
+      "end_date": "2026-08-10",
+      "days": [
+        {
+          "date": "2026-08-06",
+          "day_index": 0,
+          "city": "黄山",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "抵达黄山后先前往徽州区呈坎古村,感受徽州古村落与自然田园风光；下午前往翡翠谷,观赏碧绿潭水与清凉溪谷。当天以轻度户外为主,便于适应天气与体力。",
+          "transportation": "公共交通:市区或黄山北站可乘坐旅游专线、班车前往呈坎；呈坎至翡翠谷建议乘坐景区直通车、班车或短途打车,雨天请预留更多换乘时间。",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "布丁酒店（黄山屯溪老街店）",
+            "address": "黄山东路3号百盛苑2幢4-7层（新安北路12）",
+            "location": {
+              "longitude": 118.3375,
+              "latitude": 30.2728
+            },
+            "price_range": "180-260元",
+            "rating": "4.2",
+            "distance": "距离屯溪老街较近,距离黄山风景区汤口换乘中心约50公里,车程约1小时",
+            "type": "经济型酒店",
+            "estimated_cost": 220
+          },
+          "attractions": [
+            {
+              "name": "呈坎古村",
+              "address": "安徽省黄山市徽州区呈坎镇呈坎村",
+              "location": {
+                "longitude": 118.2037,
+                "latitude": 30.0065
+              },
+              "visit_duration": 240,
+              "description": "呈坎古村以徽州古村落格局、祠堂、古巷和水口景观著称,适合慢游拍照。雨天石板路湿滑,建议穿防滑鞋并携带雨具。",
+              "category": "古村落",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 107,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "翡翠谷",
+              "address": "安徽省黄山市黄山区汤口镇山岔村",
+              "location": {
+                "longitude": 118.2217,
+                "latitude": 30.11416
+              },
+              "visit_duration": 180,
+              "description": "翡翠谷水色碧绿清凉,适合夏日观水、赏潭、轻徒步。若降雨较大,请远离溪谷边缘,注意防滑与景区安全提示。",
+              "category": "峡谷水景",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 75,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "屯溪早点",
+              "address": null,
+              "location": null,
+              "description": "推荐黄山烧饼、豆浆、茶叶蛋等本地便携早餐,适合抵达后快速补充体力。",
+              "estimated_cost": 25
+            },
+            {
+              "type": "lunch",
+              "name": "呈坎农家菜",
+              "address": null,
+              "location": null,
+              "description": "推荐毛豆腐、笋衣烧肉、徽州豆腐等本地家常菜,古村周边餐馆选择较多。",
+              "estimated_cost": 55
+            },
+            {
+              "type": "dinner",
+              "name": "屯溪徽菜馆",
+              "address": null,
+              "location": null,
+              "description": "推荐臭鳜鱼、石耳炖鸡、黄山双石等徽菜,晚餐后可在酒店附近休息,为次日登山蓄力。",
+              "estimated_cost": 85
+            }
+          ]
+        },
+        {
+          "date": "2026-08-07",
+          "day_index": 1,
+          "city": "黄山",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "黄山后山经典线路:从汤口换乘中心进入景区,乘云谷索道上山,游览始信峰、北海景区,观赏梦笔生花、猴子观海等代表景观。黄山风景区门票需提前一周购买,雨天请特别关注景区开放公告。",
+          "transportation": "公共交通:市区汽车站或旅游专线前往汤口换乘中心,再乘景区大巴至云谷寺；建议云谷索道上山,索道及景区交通费用计入当地交通预算。",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "布丁酒店（黄山屯溪老街店）",
+            "address": "黄山东路3号百盛苑2幢4-7层（新安北路12）",
+            "location": {
+              "longitude": 118.3375,
+              "latitude": 30.2728
+            },
+            "price_range": "180-260元",
+            "rating": "4.2",
+            "distance": "距离屯溪老街较近,距离黄山风景区汤口换乘中心约50公里,车程约1小时",
+            "type": "经济型酒店",
+            "estimated_cost": 220
+          },
+          "attractions": [
+            {
+              "name": "黄山风景区",
+              "address": "安徽省黄山市黄山区汤口镇黄山风景区",
+              "location": {
+                "longitude": 118.160164,
+                "latitude": 30.139322
+              },
+              "visit_duration": 720,
+              "description": "黄山风景区是本次行程核心,后山路线成熟,适合首次登山游客。请务必提前一周购买黄山门票,并在雨天出行前查看景区实时公告,注意防滑。",
+              "category": "山岳自然风光",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 190,
+              "reservation_required": true,
+              "reservation_tips": "笔记提到出发前提前一周购买黄山门票。"
+            },
+            {
+              "name": "始信峰",
+              "address": "安徽省黄山市黄山区黄山风景区北海片区",
+              "location": {
+                "longitude": 118.174747,
+                "latitude": 30.141666
+              },
+              "visit_duration": 60,
+              "description": "始信峰是后山经典观景点,奇松、怪石、云海视野较好。雨天台阶湿滑,请抓稳扶手,按景区指引游览。",
+              "category": "山峰观景",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "北海景区",
+              "address": "安徽省黄山市黄山区黄山风景区北海片区",
+              "location": {
+                "longitude": 118.1686,
+                "latitude": 30.1433
+              },
+              "visit_duration": 120,
+              "description": "北海景区是后山核心游览区,可顺路观赏梦笔生花、猴子观海等景观。此处地势相对开阔,适合中途补给和短暂休息。",
+              "category": "景区观景",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "酒店周边早餐",
+              "address": null,
+              "location": null,
+              "description": "建议吃面条、包子、鸡蛋、豆浆等,登山日早餐要吃饱。",
+              "estimated_cost": 30
+            },
+            {
+              "type": "lunch",
+              "name": "山上简餐",
+              "address": null,
+              "location": null,
+              "description": "山上餐饮价格较高,可准备面包、自热饭、能量棒,或在山上餐厅购买简餐。",
+              "estimated_cost": 65
+            },
+            {
+              "type": "dinner",
+              "name": "汤口或屯溪徽菜简餐",
+              "address": null,
+              "location": null,
+              "description": "下山后建议补充热食,可选择笋干烧肉、鸡蛋羹、青菜豆腐等易消化菜品。",
+              "estimated_cost": 90
+            }
+          ]
+        },
+        {
+          "date": "2026-08-08",
+          "day_index": 2,
+          "city": "黄山",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "黄山第二日聚焦西海大峡谷与光明顶方向。若天气允许,可从排云亭附近进入西海大峡谷,再结合地轨缆车或徒步前往光明顶。雨天峡谷栈道湿滑,若景区临时封闭,请改为北海、排云亭周边短距离游览。",
+          "transportation": "公共交通:市区或汤口乘坐景区大巴至西海大峡谷、排云亭方向；西海大峡谷地轨缆车视天气与体力选择乘坐,费用计入当地交通预算。",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "布丁酒店（黄山屯溪老街店）",
+            "address": "黄山东路3号百盛苑2幢4-7层（新安北路12）",
+            "location": {
+              "longitude": 118.3375,
+              "latitude": 30.2728
+            },
+            "price_range": "180-260元",
+            "rating": "4.2",
+            "distance": "距离屯溪老街较近,距离黄山风景区汤口换乘中心约50公里,车程约1小时",
+            "type": "经济型酒店",
+            "estimated_cost": 220
+          },
+          "attractions": [
+            {
+              "name": "黄山风景区",
+              "address": "安徽省黄山市黄山区汤口镇黄山风景区",
+              "location": {
+                "longitude": 118.160164,
+                "latitude": 30.139322
+              },
+              "visit_duration": 720,
+              "description": "本日继续游览黄山风景区,重点为西海大峡谷与高山观景区域。请再次确认门票及景区开放情况,雨天务必穿防滑鞋,避免前往封闭栈道。",
+              "category": "山岳自然风光",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 190,
+              "reservation_required": true,
+              "reservation_tips": "笔记提到出发前提前一周购买黄山门票。"
+            },
+            {
+              "name": "西海大峡谷",
+              "address": "安徽省黄山市黄山区黄山风景区西海片区",
+              "location": {
+                "longitude": 118.156824,
+                "latitude": 30.132934
+              },
+              "visit_duration": 240,
+              "description": "西海大峡谷是黄山热门徒步区域,峡谷纵深、云雾景观丰富。雨后栈道可能湿滑,若遇封闭请勿强行进入。",
+              "category": "峡谷徒步",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "光明顶",
+              "address": "安徽省黄山市黄山区黄山风景区中部",
+              "location": {
+                "longitude": 118.1589,
+                "latitude": 30.1362
+              },
+              "visit_duration": 60,
+              "description": "光明顶是黄山重要观景点,视野开阔,适合观云海、日落和日出。雨天风大时请注意保暖与防滑。",
+              "category": "山峰观景",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "登山早餐",
+              "address": null,
+              "location": null,
+              "description": "建议面条、馒头、鸡蛋、牛奶或豆浆,保证充足碳水。",
+              "estimated_cost": 30
+            },
+            {
+              "type": "lunch",
+              "name": "山上路餐",
+              "address": null,
+              "location": null,
+              "description": "建议携带面包、火腿肠、巧克力、牛肉干等便携食物,也可在山上补给点购买热饮。",
+              "estimated_cost": 60
+            },
+            {
+              "type": "dinner",
+              "name": "下山晚餐",
+              "address": null,
+              "location": null,
+              "description": "推荐汤口镇或屯溪市区食用徽菜简餐,注意补充蔬菜和热汤。",
+              "estimated_cost": 90
+            }
+          ]
+        },
+        {
+          "date": "2026-08-09",
+          "day_index": 3,
+          "city": "黄山",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "黄山前山线路:以迎客松、天都峰方向为核心,途经百步云梯、鳌鱼峰等经典节点。天都峰地势险峻,雨天或轮休封闭时请勿冒险攀爬,可改为远观或选择较平缓路段游览。",
+          "transportation": "公共交通:市区或汤口前往黄山风景区慈光阁方向,建议乘玉屏索道或徒步上山；景区大巴、索道费用计入当地交通预算。",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "布丁酒店（黄山屯溪老街店）",
+            "address": "黄山东路3号百盛苑2幢4-7层（新安北路12）",
+            "location": {
+              "longitude": 118.3375,
+              "latitude": 30.2728
+            },
+            "price_range": "180-260元",
+            "rating": "4.2",
+            "distance": "距离屯溪老街较近,距离黄山风景区汤口换乘中心约50公里,车程约1小时",
+            "type": "经济型酒店",
+            "estimated_cost": 220
+          },
+          "attractions": [
+            {
+              "name": "黄山风景区",
+              "address": "安徽省黄山市黄山区汤口镇黄山风景区",
+              "location": {
+                "longitude": 118.160164,
+                "latitude": 30.139322
+              },
+              "visit_duration": 720,
+              "description": "本日游览黄山前山区域,重点为迎客松与天都峰方向。请提前确认门票及前山索道、步道开放情况,雨天注意台阶湿滑。",
+              "category": "山岳自然风光",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 190,
+              "reservation_required": true,
+              "reservation_tips": "笔记提到出发前提前一周购买黄山门票。"
+            },
+            {
+              "name": "迎客松",
+              "address": "安徽省黄山市黄山区黄山风景区玉屏楼附近",
+              "location": {
+                "longitude": 118.175747,
+                "latitude": 30.122346
+              },
+              "visit_duration": 30,
+              "description": "迎客松是黄山标志景观之一,游客较多,建议按秩序排队拍照。雨后观景时请注意脚下安全。",
+              "category": "奇松地标",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "天都峰",
+              "address": "安徽省黄山市黄山区黄山风景区前山",
+              "location": {
+                "longitude": 118.179577,
+                "latitude": 30.11826
+              },
+              "visit_duration": 120,
+              "description": "天都峰为黄山险峰,视野震撼,但雨天、大风或封闭管理期间不适合攀爬。若未开放,请勿前往,可在安全区域远观。",
+              "category": "山峰徒步",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "酒店附近早餐",
+              "address": null,
+              "location": null,
+              "description": "建议选择热汤面、包子、鸡蛋等,前山徒步强度较大,早餐要充足。",
+              "estimated_cost": 30
+            },
+            {
+              "type": "lunch",
+              "name": "山上简餐",
+              "address": null,
+              "location": null,
+              "description": "可在玉屏楼、光明顶或沿途补给点购买简餐,也可自备高热量食物。",
+              "estimated_cost": 65
+            },
+            {
+              "type": "dinner",
+              "name": "返程前晚餐",
+              "address": null,
+              "location": null,
+              "description": "推荐在屯溪市区品尝徽菜,如臭鳜鱼、毛豆腐、笋干烧肉等,晚餐后整理行李。",
+              "estimated_cost": 95
+            }
+          ]
+        },
+        {
+          "date": "2026-08-10",
+          "day_index": 4,
+          "city": "黄山",
+          "is_transfer_day": true,
+          "transfer_info": "返程日。建议乘坐高铁或大巴离开黄山；暴雨天气请预留充足时间前往车站,并关注车次变化。",
+          "description": "当日预报暴雨,为避免山洪、滑坡和道路湿滑风险,不安排登山、峡谷、溯溪等户外项目。改为屯溪老街、黎阳in巷进行低强度城市漫步,购买伴手礼并视天气返程。",
+          "transportation": "市区内步行或公交出行；返程建议提前前往黄山北站或汽车站,暴雨可能导致交通延误。",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "布丁酒店（黄山屯溪老街店）",
+            "address": "黄山东路3号百盛苑2幢4-7层（新安北路12）",
+            "location": {
+              "longitude": 118.3375,
+              "latitude": 30.2728
+            },
+            "price_range": "0元（返程日不安排住宿）",
+            "rating": "4.2",
+            "distance": "距离屯溪老街较近,便于返程前短暂停留",
+            "type": "经济型酒店",
+            "estimated_cost": 0
+          },
+          "attractions": [
+            {
+              "name": "屯溪老街",
+              "address": "安徽省黄山市屯溪区屯溪老街",
+              "location": {
+                "longitude": 118.3382,
+                "latitude": 30.273
+              },
+              "visit_duration": 90,
+              "description": "屯溪老街适合暴雨天作为备选行程,可逛徽墨、歙砚、黄山烧饼等店铺。雨天路面湿滑,请避免长时间滞留户外。",
+              "category": "历史文化街区",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "黎阳in巷",
+              "address": "安徽省黄山市屯溪区黎阳镇",
+              "location": {
+                "longitude": 118.3328,
+                "latitude": 30.2705
+              },
+              "visit_duration": 90,
+              "description": "黎阳in巷与屯溪老街隔江相望,适合轻松散步、拍照和购买伴手礼。若暴雨持续,建议缩短行程并提前返程。",
+              "category": "历史文化街区",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "酒店周边早餐",
+              "address": null,
+              "location": null,
+              "description": "建议选择清淡热食,如粥、包子、面条,便于返程。",
+              "estimated_cost": 25
+            },
+            {
+              "type": "lunch",
+              "name": "屯溪老街简餐",
+              "address": null,
+              "location": null,
+              "description": "可品尝黄山烧饼、馄饨、徽州小吃等,避免生冷食物。",
+              "estimated_cost": 55
+            },
+            {
+              "type": "dinner",
+              "name": "返程晚餐",
+              "address": null,
+              "location": null,
+              "description": "若当日返程较晚,可在车站附近简单用餐；暴雨天建议优先选择安全、熟悉的餐饮区域。",
+              "estimated_cost": 80
+            }
+          ]
+        }
+      ],
+      "weather_info": [
+        {
+          "date": "2026-08-06",
+          "city": "黄山",
+          "day_weather": "小雨",
+          "night_weather": "阴",
+          "day_temp": 31,
+          "night_temp": 24,
+          "wind_direction": "东南风",
+          "wind_power": "1-3级"
+        },
+        {
+          "date": "2026-08-07",
+          "city": "黄山",
+          "day_weather": "小雨",
+          "night_weather": "多云",
+          "day_temp": 30,
+          "night_temp": 24,
+          "wind_direction": "东北风",
+          "wind_power": "1-3级"
+        },
+        {
+          "date": "2026-08-08",
+          "city": "黄山",
+          "day_weather": "中雨",
+          "night_weather": "小雨",
+          "day_temp": 29,
+          "night_temp": 24,
+          "wind_direction": "东南风",
+          "wind_power": "1-3级"
+        },
+        {
+          "date": "2026-08-09",
+          "city": "黄山",
+          "day_weather": "小雨",
+          "night_weather": "阴",
+          "day_temp": 30,
+          "night_temp": 24,
+          "wind_direction": "西南风",
+          "wind_power": "1-3级"
+        },
+        {
+          "date": "2026-08-10",
+          "city": "黄山",
+          "day_weather": "暴雨",
+          "night_weather": "中雨",
+          "day_temp": 27,
+          "night_temp": 24,
+          "wind_direction": "东北风",
+          "wind_power": "1-3级"
+        }
+      ],
+      "overall_suggestions": "本次5天黄山行程以自然风光为核心,但预报显示行程后期有暴雨,前期也多有降雨,请务必把安全放在第一位。黄山风景区门票建议提前一周购买,并每天出发前查看景区公告、索道开放情况和天气预警。登山日请穿防滑徒步鞋,携带雨衣、登山杖、充电宝、饮用水和高热量食物；雨天山路湿滑,避免攀爬封闭或危险路段,尤其不要强行进入西海大峡谷封闭栈道或天都峰未开放区域。住宿选择屯溪老街附近经济型酒店,餐饮和交通较方便,但距离黄山风景区约1小时车程,登山日需尽早出发。最后一天暴雨,建议取消登山和峡谷溯溪,改为市区低强度活动并预留返程时间。",
+      "budget": {
+        "total_attractions": 752,
+        "total_hotels": 880,
+        "total_meals": 880,
+        "total_transportation": 700,
+        "total_inter_city_transport": 0,
+        "total": 3212
+      }
+    },
+    "graph_data": {
+      "nodes": [
+        {
+          "id": "city_黄山",
+          "name": "黄山",
+          "category": 0,
+          "symbolSize": 70,
+          "itemStyle": {
+            "color": "#4A90D9"
+          },
+          "value": "2026-08-06 ~ 2026-08-10"
+        },
+        {
+          "id": "day_0",
+          "name": "第1天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-06"
+        },
+        {
+          "id": "attr_0_0_呈坎古村",
+          "name": "呈坎古村",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市徽州区呈坎镇呈坎村 | 游览240分钟 | 门票¥107"
+        },
+        {
+          "id": "attr_0_1_翡翠谷",
+          "name": "翡翠谷",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区汤口镇山岔村 | 游览180分钟 | 门票¥75"
+        },
+        {
+          "id": "hotel_0_布丁酒店（黄山屯溪老街店）",
+          "name": "布丁酒店（黄山屯溪老街店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "180-260元 | ¥220/晚"
+        },
+        {
+          "id": "meal_0_0_屯溪早点",
+          "name": "早餐: 屯溪早点",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥25"
+        },
+        {
+          "id": "meal_0_1_呈坎农家菜",
+          "name": "午餐: 呈坎农家菜",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥55"
+        },
+        {
+          "id": "meal_0_2_屯溪徽菜馆",
+          "name": "晚餐: 屯溪徽菜馆",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥85"
+        },
+        {
+          "id": "day_1",
+          "name": "第2天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-07"
+        },
+        {
+          "id": "attr_1_0_黄山风景区",
+          "name": "黄山风景区",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区汤口镇黄山风景区 | 游览720分钟 | 门票¥190"
+        },
+        {
+          "id": "attr_1_1_始信峰",
+          "name": "始信峰",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区北海片区 | 游览60分钟"
+        },
+        {
+          "id": "attr_1_2_北海景区",
+          "name": "北海景区",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区北海片区 | 游览120分钟"
+        },
+        {
+          "id": "hotel_1_布丁酒店（黄山屯溪老街店）",
+          "name": "布丁酒店（黄山屯溪老街店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "180-260元 | ¥220/晚"
+        },
+        {
+          "id": "meal_1_0_酒店周边早餐",
+          "name": "早餐: 酒店周边早餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥30"
+        },
+        {
+          "id": "meal_1_1_山上简餐",
+          "name": "午餐: 山上简餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥65"
+        },
+        {
+          "id": "meal_1_2_汤口或屯溪徽菜简餐",
+          "name": "晚餐: 汤口或屯溪徽菜简餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥90"
+        },
+        {
+          "id": "day_2",
+          "name": "第3天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-08"
+        },
+        {
+          "id": "attr_2_0_黄山风景区",
+          "name": "黄山风景区",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区汤口镇黄山风景区 | 游览720分钟 | 门票¥190"
+        },
+        {
+          "id": "attr_2_1_西海大峡谷",
+          "name": "西海大峡谷",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区西海片区 | 游览240分钟"
+        },
+        {
+          "id": "attr_2_2_光明顶",
+          "name": "光明顶",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区中部 | 游览60分钟"
+        },
+        {
+          "id": "hotel_2_布丁酒店（黄山屯溪老街店）",
+          "name": "布丁酒店（黄山屯溪老街店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "180-260元 | ¥220/晚"
+        },
+        {
+          "id": "meal_2_0_登山早餐",
+          "name": "早餐: 登山早餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥30"
+        },
+        {
+          "id": "meal_2_1_山上路餐",
+          "name": "午餐: 山上路餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥60"
+        },
+        {
+          "id": "meal_2_2_下山晚餐",
+          "name": "晚餐: 下山晚餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥90"
+        },
+        {
+          "id": "day_3",
+          "name": "第4天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-09"
+        },
+        {
+          "id": "attr_3_0_黄山风景区",
+          "name": "黄山风景区",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区汤口镇黄山风景区 | 游览720分钟 | 门票¥190"
+        },
+        {
+          "id": "attr_3_1_迎客松",
+          "name": "迎客松",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区玉屏楼附近 | 游览30分钟"
+        },
+        {
+          "id": "attr_3_2_天都峰",
+          "name": "天都峰",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市黄山区黄山风景区前山 | 游览120分钟"
+        },
+        {
+          "id": "hotel_3_布丁酒店（黄山屯溪老街店）",
+          "name": "布丁酒店（黄山屯溪老街店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "180-260元 | ¥220/晚"
+        },
+        {
+          "id": "meal_3_0_酒店附近早餐",
+          "name": "早餐: 酒店附近早餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥30"
+        },
+        {
+          "id": "meal_3_1_山上简餐",
+          "name": "午餐: 山上简餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥65"
+        },
+        {
+          "id": "meal_3_2_返程前晚餐",
+          "name": "晚餐: 返程前晚餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥95"
+        },
+        {
+          "id": "day_4",
+          "name": "第5天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-10"
+        },
+        {
+          "id": "attr_4_0_屯溪老街",
+          "name": "屯溪老街",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市屯溪区屯溪老街 | 游览90分钟"
+        },
+        {
+          "id": "attr_4_1_黎阳in巷",
+          "name": "黎阳in巷",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "安徽省黄山市屯溪区黎阳镇 | 游览90分钟"
+        },
+        {
+          "id": "hotel_4_布丁酒店（黄山屯溪老街店）",
+          "name": "布丁酒店（黄山屯溪老街店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "0元（返程日不安排住宿）"
+        },
+        {
+          "id": "meal_4_0_酒店周边早餐",
+          "name": "早餐: 酒店周边早餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥25"
+        },
+        {
+          "id": "meal_4_1_屯溪老街简餐",
+          "name": "午餐: 屯溪老街简餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥55"
+        },
+        {
+          "id": "meal_4_2_返程晚餐",
+          "name": "晚餐: 返程晚餐",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥80"
+        },
+        {
+          "id": "weather_2026-08-06",
+          "name": "小雨 31°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-06"
+        },
+        {
+          "id": "weather_2026-08-07",
+          "name": "小雨 30°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-07"
+        },
+        {
+          "id": "weather_2026-08-08",
+          "name": "中雨 29°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-08"
+        },
+        {
+          "id": "weather_2026-08-09",
+          "name": "小雨 30°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-09"
+        },
+        {
+          "id": "weather_2026-08-10",
+          "name": "暴雨 27°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-10"
+        },
+        {
+          "id": "budget_total",
+          "name": "总预算 ¥3212",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_attraction",
+          "name": "景点 ¥752",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_hotel",
+          "name": "酒店 ¥880",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_meal",
+          "name": "餐饮 ¥880",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_transport",
+          "name": "交通 ¥700",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "suggestion_overall",
+          "name": "本次5天黄山行程以自然风光为核心,但预报显示行程后期有暴雨,...",
+          "category": 7,
+          "symbolSize": 30,
+          "itemStyle": {
+            "color": "#B37FEB"
+          },
+          "value": "本次5天黄山行程以自然风光为核心,但预报显示行程后期有暴雨,前期也多有降雨,请务必把安全放在第一位。黄山风景区门票建议提前一周购买,并每天出发前查看景区公告、索道开放情况和天气预警。登山日请穿防滑徒步鞋,携带雨衣、登山杖、充电宝、饮用水和高热量食物；雨天山路湿滑,避免攀爬封闭或危险路段,尤其不要强行进入西海大峡谷封闭栈道或天都峰未开放区域。住宿选择屯溪老街附近经济型酒店,餐饮和交通较方便,但距离黄山风景区约1小时车程,登山日需尽早出发。最后一天暴雨,建议取消登山和峡谷溯溪,改为市区低强度活动并预留返程时间。"
+        }
+      ],
+      "edges": [
+        {
+          "source": "city_黄山",
+          "target": "day_0",
+          "label": "行程"
+        },
+        {
+          "source": "day_0",
+          "target": "attr_0_0_呈坎古村",
+          "label": "游览"
+        },
+        {
+          "source": "day_0",
+          "target": "attr_0_1_翡翠谷",
+          "label": "游览"
+        },
+        {
+          "source": "attr_0_0_呈坎古村",
+          "target": "attr_0_1_翡翠谷",
+          "label": "下一站"
+        },
+        {
+          "source": "day_0",
+          "target": "hotel_0_布丁酒店（黄山屯溪老街店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_0_屯溪早点",
+          "label": "早餐"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_1_呈坎农家菜",
+          "label": "午餐"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_2_屯溪徽菜馆",
+          "label": "晚餐"
+        },
+        {
+          "source": "city_黄山",
+          "target": "day_1",
+          "label": "行程"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_0_黄山风景区",
+          "label": "游览"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_1_始信峰",
+          "label": "游览"
+        },
+        {
+          "source": "attr_1_0_黄山风景区",
+          "target": "attr_1_1_始信峰",
+          "label": "下一站"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_2_北海景区",
+          "label": "游览"
+        },
+        {
+          "source": "attr_1_1_始信峰",
+          "target": "attr_1_2_北海景区",
+          "label": "下一站"
+        },
+        {
+          "source": "day_1",
+          "target": "hotel_1_布丁酒店（黄山屯溪老街店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_0_酒店周边早餐",
+          "label": "早餐"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_1_山上简餐",
+          "label": "午餐"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_2_汤口或屯溪徽菜简餐",
+          "label": "晚餐"
+        },
+        {
+          "source": "city_黄山",
+          "target": "day_2",
+          "label": "行程"
+        },
+        {
+          "source": "day_2",
+          "target": "attr_2_0_黄山风景区",
+          "label": "游览"
+        },
+        {
+          "source": "day_2",
+          "target": "attr_2_1_西海大峡谷",
+          "label": "游览"
+        },
+        {
+          "source": "attr_2_0_黄山风景区",
+          "target": "attr_2_1_西海大峡谷",
+          "label": "下一站"
+        },
+        {
+          "source": "day_2",
+          "target": "attr_2_2_光明顶",
+          "label": "游览"
+        },
+        {
+          "source": "attr_2_1_西海大峡谷",
+          "target": "attr_2_2_光明顶",
+          "label": "下一站"
+        },
+        {
+          "source": "day_2",
+          "target": "hotel_2_布丁酒店（黄山屯溪老街店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_2",
+          "target": "meal_2_0_登山早餐",
+          "label": "早餐"
+        },
+        {
+          "source": "day_2",
+          "target": "meal_2_1_山上路餐",
+          "label": "午餐"
+        },
+        {
+          "source": "day_2",
+          "target": "meal_2_2_下山晚餐",
+          "label": "晚餐"
+        },
+        {
+          "source": "city_黄山",
+          "target": "day_3",
+          "label": "行程"
+        },
+        {
+          "source": "day_3",
+          "target": "attr_3_0_黄山风景区",
+          "label": "游览"
+        },
+        {
+          "source": "day_3",
+          "target": "attr_3_1_迎客松",
+          "label": "游览"
+        },
+        {
+          "source": "attr_3_0_黄山风景区",
+          "target": "attr_3_1_迎客松",
+          "label": "下一站"
+        },
+        {
+          "source": "day_3",
+          "target": "attr_3_2_天都峰",
+          "label": "游览"
+        },
+        {
+          "source": "attr_3_1_迎客松",
+          "target": "attr_3_2_天都峰",
+          "label": "下一站"
+        },
+        {
+          "source": "day_3",
+          "target": "hotel_3_布丁酒店（黄山屯溪老街店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_3",
+          "target": "meal_3_0_酒店附近早餐",
+          "label": "早餐"
+        },
+        {
+          "source": "day_3",
+          "target": "meal_3_1_山上简餐",
+          "label": "午餐"
+        },
+        {
+          "source": "day_3",
+          "target": "meal_3_2_返程前晚餐",
+          "label": "晚餐"
+        },
+        {
+          "source": "city_黄山",
+          "target": "day_4",
+          "label": "行程"
+        },
+        {
+          "source": "day_4",
+          "target": "attr_4_0_屯溪老街",
+          "label": "游览"
+        },
+        {
+          "source": "day_4",
+          "target": "attr_4_1_黎阳in巷",
+          "label": "游览"
+        },
+        {
+          "source": "attr_4_0_屯溪老街",
+          "target": "attr_4_1_黎阳in巷",
+          "label": "下一站"
+        },
+        {
+          "source": "day_4",
+          "target": "hotel_4_布丁酒店（黄山屯溪老街店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_4",
+          "target": "meal_4_0_酒店周边早餐",
+          "label": "早餐"
+        },
+        {
+          "source": "day_4",
+          "target": "meal_4_1_屯溪老街简餐",
+          "label": "午餐"
+        },
+        {
+          "source": "day_4",
+          "target": "meal_4_2_返程晚餐",
+          "label": "晚餐"
+        },
+        {
+          "source": "day_0",
+          "target": "weather_2026-08-06",
+          "label": "天气"
+        },
+        {
+          "source": "day_1",
+          "target": "weather_2026-08-07",
+          "label": "天气"
+        },
+        {
+          "source": "day_2",
+          "target": "weather_2026-08-08",
+          "label": "天气"
+        },
+        {
+          "source": "day_3",
+          "target": "weather_2026-08-09",
+          "label": "天气"
+        },
+        {
+          "source": "day_4",
+          "target": "weather_2026-08-10",
+          "label": "天气"
+        },
+        {
+          "source": "city_黄山",
+          "target": "budget_total",
+          "label": "预算"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_attraction",
+          "label": "景点"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_hotel",
+          "label": "酒店"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_meal",
+          "label": "餐饮"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_transport",
+          "label": "交通"
+        },
+        {
+          "source": "city_黄山",
+          "target": "suggestion_overall",
+          "label": "建议"
+        }
+      ],
+      "categories": [
+        {
+          "name": "城市"
+        },
+        {
+          "name": "日程"
+        },
+        {
+          "name": "景点"
+        },
+        {
+          "name": "酒店"
+        },
+        {
+          "name": "餐饮"
+        },
+        {
+          "name": "天气"
+        },
+        {
+          "name": "预算"
+        },
+        {
+          "name": "偏好/建议"
+        }
+      ]
+    }
+  },
+  "error": null,
+  "request_payload": {
+    "city": "中国-黄山",
+    "cities": [
+      {
+        "city": "中国-黄山",
+        "days": 5
+      }
+    ],
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-10",
+    "travel_days": 5,
+    "transportation": "公共交通",
+    "accommodation": "经济型酒店",
+    "preferences": [
+      "自然风光"
+    ],
+    "free_text_input": "",
+    "language": "zh-CN"
+  }
+}

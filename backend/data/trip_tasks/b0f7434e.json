@@ -1,0 +1,707 @@
+{
+  "task_id": "b0f7434e",
+  "plan_id": "b0f7434e",
+  "status": "completed",
+  "stage": "completed",
+  "progress": 100,
+  "message": "旅行计划生成成功",
+  "result": {
+    "success": true,
+    "message": "旅行计划生成成功",
+    "plan_id": "b0f7434e",
+    "data": {
+      "city": "南京",
+      "cities": [
+        "南京"
+      ],
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-08",
+      "days": [
+        {
+          "date": "2026-08-07",
+          "day_index": 0,
+          "city": "南京",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "第1天以南京经典历史文化线路为主:上午趁早游览中山陵,避开高温与人流；下午前往总统府,了解近代史；傍晚到夫子庙品尝秦淮小吃、夜游秦淮。",
+          "transportation": "自驾为主,景区间车程约20-40分钟,建议使用景区或周边正规停车场",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "南京月亮旅社（夫子庙中华门店）",
+            "address": "南京市秦淮区雨花路24-2号",
+            "location": {
+              "longitude": 118.786123,
+              "latitude": 32.017456
+            },
+            "price_range": "150-220元",
+            "rating": "4.2",
+            "distance": "距离夫子庙约500米",
+            "type": "经济型酒店",
+            "estimated_cost": 180
+          },
+          "attractions": [
+            {
+              "name": "中山陵",
+              "address": "南京市玄武区石象路7号",
+              "location": {
+                "longitude": 118.854097,
+                "latitude": 32.054508
+              },
+              "visit_duration": 150,
+              "description": "中山陵是南京最具代表性的历史文化地标之一,依山而建,气势庄重。暑期天气炎热,建议清晨尽早到达,注意防暑、防晒,并尽量错峰游览。",
+              "category": "历史文化",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "总统府",
+              "address": "南京市玄武区长江路292号",
+              "location": {
+                "longitude": 118.793258,
+                "latitude": 32.048967
+              },
+              "visit_duration": 120,
+              "description": "南京总统府兼具近代历史建筑与园林空间,适合下午室内参观,了解南京在中国近代史中的重要地位。高温天气下可作为相对舒适的游览点。",
+              "category": "历史文化",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 35,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "夫子庙",
+              "address": "南京市秦淮区贡院西街53号",
+              "location": {
+                "longitude": 118.788899,
+                "latitude": 32.02066
+              },
+              "visit_duration": 120,
+              "description": "夫子庙是南京秦淮风光带的核心区域,适合傍晚和夜间游览,可品尝小吃、逛秦淮街区。购买雨花石等纪念品时注意理性消费,避免踩坑。",
+              "category": "美食街区",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "李记清真馆牛肉锅贴",
+              "address": null,
+              "location": null,
+              "description": "南京本地人气早餐,推荐牛肉锅贴、牛肉汤,适合早间快速补充能量。",
+              "estimated_cost": 25
+            },
+            {
+              "type": "lunch",
+              "name": "南京大牌档（德基广场店）",
+              "address": null,
+              "location": null,
+              "description": "可品尝盐水鸭、美龄粥、鸭血粉丝汤等南京风味,环境适合午间休整。",
+              "estimated_cost": 60
+            },
+            {
+              "type": "dinner",
+              "name": "夫子庙秦淮小吃",
+              "address": null,
+              "location": null,
+              "description": "推荐鸭血粉丝汤、鸡汁汤包、赤豆元宵、桂花糖粥等,边逛边吃。",
+              "estimated_cost": 90
+            }
+          ]
+        },
+        {
+          "date": "2026-08-08",
+          "day_index": 1,
+          "city": "南京",
+          "is_transfer_day": false,
+          "transfer_info": "",
+          "description": "第2天以博物馆与城南历史文化街区为主:上午参观南京博物院,室内游览更适合高温天气；下午游览中华门瓮城,随后到老门东体验南京城南风貌与美食。",
+          "transportation": "自驾或短途打车均可,南京博物院、中华门、老门东之间距离较近,建议合理安排停车",
+          "accommodation": "经济型酒店",
+          "hotel": {
+            "name": "南京月亮旅社（夫子庙中华门店）",
+            "address": "南京市秦淮区雨花路24-2号",
+            "location": {
+              "longitude": 118.786123,
+              "latitude": 32.017456
+            },
+            "price_range": "150-220元",
+            "rating": "4.2",
+            "distance": "距离夫子庙约500米",
+            "type": "经济型酒店",
+            "estimated_cost": 180
+          },
+          "attractions": [
+            {
+              "name": "南京博物院",
+              "address": "南京市玄武区中山东路321号",
+              "location": {
+                "longitude": 118.821678,
+                "latitude": 32.043912
+              },
+              "visit_duration": 150,
+              "description": "南京博物院馆藏丰富,是了解江苏历史与江南文化的重要场所。夏季室内参观相对凉爽,建议提前通过官方渠道预约,暑期名额可能较紧张。",
+              "category": "博物馆",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": true,
+              "reservation_tips": "建议提前通过南京博物院官方公众号或官网预约,携带身份证件入园"
+            },
+            {
+              "name": "中华门瓮城",
+              "address": "南京市秦淮区中华门城堡",
+              "location": {
+                "longitude": 118.785126,
+                "latitude": 32.016789
+              },
+              "visit_duration": 90,
+              "description": "中华门瓮城是南京明城墙的重要组成部分,城防结构壮观,适合喜欢历史古迹的游客。下午游览时请注意补水防晒。",
+              "category": "历史古迹",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 30,
+              "reservation_required": false,
+              "reservation_tips": ""
+            },
+            {
+              "name": "老门东",
+              "address": "南京市秦淮区剪子巷与箍桶巷交叉口附近",
+              "location": {
+                "longitude": 118.794123,
+                "latitude": 32.018456
+              },
+              "visit_duration": 150,
+              "description": "老门东保留了南京城南街巷风貌,兼具历史文化与美食小吃,适合傍晚慢逛,体验南京本地生活气息。",
+              "category": "历史文化街区",
+              "rating": null,
+              "photos": [],
+              "poi_id": "",
+              "image_url": null,
+              "ticket_price": 0,
+              "reservation_required": false,
+              "reservation_tips": ""
+            }
+          ],
+          "meals": [
+            {
+              "type": "breakfast",
+              "name": "芳婆糕团店",
+              "address": null,
+              "location": null,
+              "description": "南京老字号早餐,推荐乌饭团、糕团、豆浆等,价格亲民。",
+              "estimated_cost": 25
+            },
+            {
+              "type": "lunch",
+              "name": "老门东蒋有记/蓝老大",
+              "address": null,
+              "location": null,
+              "description": "推荐牛肉锅贴、糖粥藕、桂花汤圆等南京传统小吃,适合在老门东游玩时用餐。",
+              "estimated_cost": 70
+            },
+            {
+              "type": "dinner",
+              "name": "狮子桥美食街",
+              "address": null,
+              "location": null,
+              "description": "可品尝盐水鸭、狮子头、桂花糖芋苗等南京风味,适合作为行程收尾晚餐。",
+              "estimated_cost": 80
+            }
+          ]
+        }
+      ],
+      "weather_info": [
+        {
+          "date": "2026-08-07",
+          "city": "南京",
+          "day_weather": "晴",
+          "night_weather": "多云",
+          "day_temp": 35,
+          "night_temp": 27,
+          "wind_direction": "东北风",
+          "wind_power": "4级"
+        },
+        {
+          "date": "2026-08-08",
+          "city": "南京",
+          "day_weather": "多云",
+          "night_weather": "多云",
+          "day_temp": 35,
+          "night_temp": 27,
+          "wind_direction": "东北风",
+          "wind_power": "1-3级"
+        }
+      ],
+      "overall_suggestions": "南京8月上旬气温较高,两天行程建议以'早出、午休、傍晚活动'为节奏,减少正午长时间户外暴露。自驾出行请提前关注景区停车场位置,中山陵、夫子庙周边停车位较紧张,建议早到或选择周边停车场。南京博物院需提前预约,请携带身份证件。餐饮方面可重点体验鸭血粉丝汤、盐水鸭、牛肉锅贴、糖粥藕等南京特色,但夏季用餐请注意选择卫生条件良好的店铺。",
+      "budget": {
+        "total_attractions": 65,
+        "total_hotels": 360,
+        "total_meals": 350,
+        "total_transportation": 160,
+        "total_inter_city_transport": 0,
+        "total": 935
+      }
+    },
+    "graph_data": {
+      "nodes": [
+        {
+          "id": "city_南京",
+          "name": "南京",
+          "category": 0,
+          "symbolSize": 70,
+          "itemStyle": {
+            "color": "#4A90D9"
+          },
+          "value": "2026-08-07 ~ 2026-08-08"
+        },
+        {
+          "id": "day_0",
+          "name": "第1天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-07"
+        },
+        {
+          "id": "attr_0_0_中山陵",
+          "name": "中山陵",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市玄武区石象路7号 | 游览150分钟"
+        },
+        {
+          "id": "attr_0_1_总统府",
+          "name": "总统府",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市玄武区长江路292号 | 游览120分钟 | 门票¥35"
+        },
+        {
+          "id": "attr_0_2_夫子庙",
+          "name": "夫子庙",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市秦淮区贡院西街53号 | 游览120分钟"
+        },
+        {
+          "id": "hotel_0_南京月亮旅社（夫子庙中华门店）",
+          "name": "南京月亮旅社（夫子庙中华门店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "150-220元 | ¥180/晚"
+        },
+        {
+          "id": "meal_0_0_李记清真馆牛肉锅贴",
+          "name": "早餐: 李记清真馆牛肉锅贴",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥25"
+        },
+        {
+          "id": "meal_0_1_南京大牌档（德基广场店）",
+          "name": "午餐: 南京大牌档（德基广场店）",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥60"
+        },
+        {
+          "id": "meal_0_2_夫子庙秦淮小吃",
+          "name": "晚餐: 夫子庙秦淮小吃",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥90"
+        },
+        {
+          "id": "day_1",
+          "name": "第2天",
+          "category": 1,
+          "symbolSize": 45,
+          "itemStyle": {
+            "color": "#5B8FF9"
+          },
+          "value": "2026-08-08"
+        },
+        {
+          "id": "attr_1_0_南京博物院",
+          "name": "南京博物院",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市玄武区中山东路321号 | 游览150分钟"
+        },
+        {
+          "id": "attr_1_1_中华门瓮城",
+          "name": "中华门瓮城",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市秦淮区中华门城堡 | 游览90分钟 | 门票¥30"
+        },
+        {
+          "id": "attr_1_2_老门东",
+          "name": "老门东",
+          "category": 2,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#5AD8A6"
+          },
+          "value": "南京市秦淮区剪子巷与箍桶巷交叉口附近 | 游览150分钟"
+        },
+        {
+          "id": "hotel_1_南京月亮旅社（夫子庙中华门店）",
+          "name": "南京月亮旅社（夫子庙中华门店）",
+          "category": 3,
+          "symbolSize": 35,
+          "itemStyle": {
+            "color": "#F6BD16"
+          },
+          "value": "150-220元 | ¥180/晚"
+        },
+        {
+          "id": "meal_1_0_芳婆糕团店",
+          "name": "早餐: 芳婆糕团店",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥25"
+        },
+        {
+          "id": "meal_1_1_老门东蒋有记/蓝老大",
+          "name": "午餐: 老门东蒋有记/蓝老大",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥70"
+        },
+        {
+          "id": "meal_1_2_狮子桥美食街",
+          "name": "晚餐: 狮子桥美食街",
+          "category": 4,
+          "symbolSize": 25,
+          "itemStyle": {
+            "color": "#E8684A"
+          },
+          "value": "¥80"
+        },
+        {
+          "id": "weather_2026-08-07",
+          "name": "晴 35°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-07"
+        },
+        {
+          "id": "weather_2026-08-08",
+          "name": "多云 35°C",
+          "category": 5,
+          "symbolSize": 28,
+          "itemStyle": {
+            "color": "#6DC8EC"
+          },
+          "value": "2026-08-08"
+        },
+        {
+          "id": "budget_total",
+          "name": "总预算 ¥935",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_attraction",
+          "name": "景点 ¥65",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_hotel",
+          "name": "酒店 ¥360",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_meal",
+          "name": "餐饮 ¥350",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "budget_budget_transport",
+          "name": "交通 ¥160",
+          "category": 6,
+          "symbolSize": 40,
+          "itemStyle": {
+            "color": "#FF9845"
+          },
+          "value": ""
+        },
+        {
+          "id": "suggestion_overall",
+          "name": "南京8月上旬气温较高,两天行程建议以'早出、午休、傍晚活动'...",
+          "category": 7,
+          "symbolSize": 30,
+          "itemStyle": {
+            "color": "#B37FEB"
+          },
+          "value": "南京8月上旬气温较高,两天行程建议以'早出、午休、傍晚活动'为节奏,减少正午长时间户外暴露。自驾出行请提前关注景区停车场位置,中山陵、夫子庙周边停车位较紧张,建议早到或选择周边停车场。南京博物院需提前预约,请携带身份证件。餐饮方面可重点体验鸭血粉丝汤、盐水鸭、牛肉锅贴、糖粥藕等南京特色,但夏季用餐请注意选择卫生条件良好的店铺。"
+        }
+      ],
+      "edges": [
+        {
+          "source": "city_南京",
+          "target": "day_0",
+          "label": "行程"
+        },
+        {
+          "source": "day_0",
+          "target": "attr_0_0_中山陵",
+          "label": "游览"
+        },
+        {
+          "source": "day_0",
+          "target": "attr_0_1_总统府",
+          "label": "游览"
+        },
+        {
+          "source": "attr_0_0_中山陵",
+          "target": "attr_0_1_总统府",
+          "label": "下一站"
+        },
+        {
+          "source": "day_0",
+          "target": "attr_0_2_夫子庙",
+          "label": "游览"
+        },
+        {
+          "source": "attr_0_1_总统府",
+          "target": "attr_0_2_夫子庙",
+          "label": "下一站"
+        },
+        {
+          "source": "day_0",
+          "target": "hotel_0_南京月亮旅社（夫子庙中华门店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_0_李记清真馆牛肉锅贴",
+          "label": "早餐"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_1_南京大牌档（德基广场店）",
+          "label": "午餐"
+        },
+        {
+          "source": "day_0",
+          "target": "meal_0_2_夫子庙秦淮小吃",
+          "label": "晚餐"
+        },
+        {
+          "source": "city_南京",
+          "target": "day_1",
+          "label": "行程"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_0_南京博物院",
+          "label": "游览"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_1_中华门瓮城",
+          "label": "游览"
+        },
+        {
+          "source": "attr_1_0_南京博物院",
+          "target": "attr_1_1_中华门瓮城",
+          "label": "下一站"
+        },
+        {
+          "source": "day_1",
+          "target": "attr_1_2_老门东",
+          "label": "游览"
+        },
+        {
+          "source": "attr_1_1_中华门瓮城",
+          "target": "attr_1_2_老门东",
+          "label": "下一站"
+        },
+        {
+          "source": "day_1",
+          "target": "hotel_1_南京月亮旅社（夫子庙中华门店）",
+          "label": "入住"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_0_芳婆糕团店",
+          "label": "早餐"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_1_老门东蒋有记/蓝老大",
+          "label": "午餐"
+        },
+        {
+          "source": "day_1",
+          "target": "meal_1_2_狮子桥美食街",
+          "label": "晚餐"
+        },
+        {
+          "source": "day_0",
+          "target": "weather_2026-08-07",
+          "label": "天气"
+        },
+        {
+          "source": "day_1",
+          "target": "weather_2026-08-08",
+          "label": "天气"
+        },
+        {
+          "source": "city_南京",
+          "target": "budget_total",
+          "label": "预算"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_attraction",
+          "label": "景点"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_hotel",
+          "label": "酒店"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_meal",
+          "label": "餐饮"
+        },
+        {
+          "source": "budget_total",
+          "target": "budget_budget_transport",
+          "label": "交通"
+        },
+        {
+          "source": "city_南京",
+          "target": "suggestion_overall",
+          "label": "建议"
+        }
+      ],
+      "categories": [
+        {
+          "name": "城市"
+        },
+        {
+          "name": "日程"
+        },
+        {
+          "name": "景点"
+        },
+        {
+          "name": "酒店"
+        },
+        {
+          "name": "餐饮"
+        },
+        {
+          "name": "天气"
+        },
+        {
+          "name": "预算"
+        },
+        {
+          "name": "偏好/建议"
+        }
+      ]
+    }
+  },
+  "error": null,
+  "request_payload": {
+    "city": "中国-南京",
+    "cities": [
+      {
+        "city": "中国-南京",
+        "days": 2
+      }
+    ],
+    "start_date": "2026-08-07",
+    "end_date": "2026-08-08",
+    "travel_days": 2,
+    "transportation": "自驾",
+    "accommodation": "经济型酒店",
+    "preferences": [
+      "历史文化",
+      "美食"
+    ],
+    "free_text_input": "",
+    "language": "zh-CN"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_comment": "JSON 清洗用例数据集(数据与逻辑分离)。每条用例: input 喂给 _sanitize_json_str, 断言清洗后可被标准 json.loads 解析且指定字段值正确。",
+  "cases": [
+    {
+      "id": "clean_json",
+      "input": "{\"city\": \"北京\", \"days\": 3}",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "markdown_fence",
+      "input": "```json\n{\"city\": \"北京\", \"days\": 3}\n```",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "js_line_comment",
+      "input": "{\"city\": \"北京\", \"days\": 3 // 行注释\n}",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "js_block_comment",
+      "input": "{\"city\": \"北京\" /* 块注释 */, \"days\": 3}",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "trailing_comma",
+      "input": "{\"city\": \"北京\", \"days\": 3,}",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "chinese_quotes",
+      "input": "{\"city\": \"北京\", \"description\": \"这是\u201c很棒\u201d的景点\"}",
+      "assert_key": "description",
+      "assert_value": "这是'很棒'的景点"
+    },
+    {
+      "id": "fullwidth_colon_in_value",
+      "input": "{\"city\": \"北京：故宫\", \"days\": 3}",
+      "assert_key": "city",
+      "assert_value": "北京:故宫"
+    },
+    {
+      "id": "fullwidth_comma_in_value",
+      "input": "{\"city\": \"北京，上海\", \"days\": 3}",
+      "assert_key": "city",
+      "assert_value": "北京,上海"
+    },
+    {
+      "id": "arithmetic_expr_with_equals",
+      "input": "{\"budget\": {\"total_attractions\": 30+54+120=204}}",
+      "assert_key": "budget.total_attractions",
+      "assert_value": 204
+    },
+    {
+      "id": "arithmetic_expr_no_equals",
+      "input": "{\"budget\": {\"total_attractions\": 30+54+120}}",
+      "assert_key": "budget.total_attractions",
+      "assert_value": 204
+    },
+    {
+      "id": "control_chars",
+      "input": "{\"city\": \"北京\u0000\", \"days\": 3}",
+      "assert_key": "days",
+      "assert_value": 3
+    },
+    {
+      "id": "nested_multiple_days",
+      "input": "{\"days\": [{\"day\": 1, \"city\": \"北京\"}, {\"day\": 2, \"city\": \"西安\"}], \"total\": 2}",
+      "assert_key": "days.1.city",
+      "assert_value": "西安"
+    }
+  ]
+}

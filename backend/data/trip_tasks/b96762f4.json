@@ -1,0 +1,29 @@
+{
+  "task_id": "b96762f4",
+  "plan_id": "b96762f4",
+  "status": "failed",
+  "stage": "failed",
+  "progress": 100,
+  "message": "旅行计划生成失败: LLM调用失败: Request timed out.",
+  "result": null,
+  "error": "旅行计划生成失败: LLM调用失败: Request timed out.",
+  "request_payload": {
+    "city": "中国-黄山",
+    "cities": [
+      {
+        "city": "中国-黄山",
+        "days": 5
+      }
+    ],
+    "start_date": "2026-08-13",
+    "end_date": "2026-08-17",
+    "travel_days": 5,
+    "transportation": "公共交通",
+    "accommodation": "经济型酒店",
+    "preferences": [
+      "自然风光"
+    ],
+    "free_text_input": "",
+    "language": "zh-CN"
+  }
+}

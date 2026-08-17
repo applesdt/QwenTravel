@@ -1,0 +1,30 @@
+{
+  "task_id": "7478911e",
+  "plan_id": "7478911e",
+  "status": "failed",
+  "stage": "failed",
+  "progress": 100,
+  "message": "旅行计划生成失败: LLM调用失败: Error code: 404 - {'error': {'message': 'The model `Qwen3.8-Max` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '9459cf32-10e9-918b-a753-a948c21c08af'}",
+  "result": null,
+  "error": "旅行计划生成失败: LLM调用失败: Error code: 404 - {'error': {'message': 'The model `Qwen3.8-Max` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '9459cf32-10e9-918b-a753-a948c21c08af'}",
+  "request_payload": {
+    "city": "中国-苏州",
+    "cities": [
+      {
+        "city": "中国-苏州",
+        "days": 3
+      }
+    ],
+    "start_date": "2026-08-07",
+    "end_date": "2026-08-09",
+    "travel_days": 3,
+    "transportation": "自驾",
+    "accommodation": "经济型酒店",
+    "preferences": [
+      "自然风光",
+      "美食"
+    ],
+    "free_text_input": "",
+    "language": "zh-CN"
+  }
+}
